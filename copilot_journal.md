@@ -1,3 +1,41 @@
+# 2026-12-01 07:32
+> "Good catch. I fixed those problems, try again"
+
+- Verified all 40 PDFs in `H:\Documents\Dropbox\Music\Sax Quartet\PDFs\xmas - trombone` with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs) (0 defects) and confirmed all 4 Jingle Bell Rock part PDFs now display `Trombone 1 of 4` through `Trombone 4 of 4`.
+- Ingested the remaining 2 Trombone Quartet arrangements (merged score + parts PDFs, copied MXL files, verified merged PDFs clean, and linked both PDF and MXL in [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html)):
+  - **Dreidel Song**: [`dreidel_song_trombone_quartet.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/dreidel_song_trombone_quartet.pdf) (12 pages: Score 4pp, Trombones 1–4 2pp each) & [`dreidel_song_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/dreidel_song_trombone_quartet.mxl)
+  - **Jingle Bell Rock**: [`jingle_bell_rock_trombone_quartet.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/jingle_bell_rock_trombone_quartet.pdf) (13 pages: Score 5pp, Trombones 1–4 2pp each) & [`jingle_bell_rock_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/jingle_bell_rock_trombone_quartet.mxl)
+- Regenerated [`esquartet/repertoire_mxl_catalog.md`](file:///H:/Documents/GitHub/esquartet/repertoire_mxl_catalog.md) (243 PDF arrangements, 227 available MXL, 93% overall coverage, Trombone Quartet at 8/8 = 100%) and [`esquartet/musx_catalog.md`](file:///H:/Documents/GitHub/esquartet/musx_catalog.md) (`3WM - Christmas (Trombone quartet)` reduced to 0 unreleased candidates).
+- Updated [`duetplay/public/quartet-songs.json`](file:///H:/Documents/GitHub/duetplay/public/quartet-songs.json) with both arrangements (manifest reached 214 songs).
+- Passed full validation suite (`npm run validate` and `npm run build:quartet`) with 0 failures and 0 warnings.
+
+# 2026-12-01 06:57
+> "I added a bunch more files to `H:\Documents\Dropbox\Music\Sax Quartet\PDFs\xmas - trombone`, including 4 new songs and all missing mxl files."
+
+- Ingested 4 missing Trombone Quartet MXL files into `esquartet/sheetmusic/` and linked them in [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html):
+  - [`joy_to_the_world_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/joy_to_the_world_trombone_quartet.mxl)
+  - [`rudolph_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/rudolph_trombone_quartet.mxl)
+  - [`sugar_rum_cherry_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/sugar_rum_cherry_trombone_quartet.mxl)
+  - [`winter_wonderland_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/winter_wonderland_trombone_quartet.mxl)
+- Ingested 2 clean new Trombone Quartet arrangements (merged score + parts PDFs, copied MXL files, and linked both PDF and MXL in [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html)):
+  - **Carol of the Bells**: [`carol_of_the_bells_trombone_quartet.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/carol_of_the_bells_trombone_quartet.pdf) (7 pages: Score 3pp, Trombones 1–4 1pp each) & [`carol_of_the_bells_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/carol_of_the_bells_trombone_quartet.mxl)
+  - **Let It Snow!**: [`let_it_snow_trombone_quartet.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/let_it_snow_trombone_quartet.pdf) (13 pages: Score 5pp, Trombones 1–4 2pp each) & [`let_it_snow_trombone_quartet.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/let_it_snow_trombone_quartet.mxl)
+- Verified all ingested PDFs with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs) (0 defects).
+- Held back 2 new Trombone Quartet arrangements due to defects found in Dropbox source PDFs:
+  - **Dreidel Song**: `Dreidel Song - Trombone Quartet - Trombone 1 of 4.pdf` failed miniaturization check (Page 1: 25.1% × 23.7%, Page 2: 25.1% × 13.3%).
+  - **Jingle Bell Rock**: Part PDFs are bass clef Concert C trombone notation, but filenames and printed part headers inside each PDF still say `Bari Sax 1 of 4` through `Bari Sax 4 of 4`.
+- Regenerated [`esquartet/repertoire_mxl_catalog.md`](file:///H:/Documents/GitHub/esquartet/repertoire_mxl_catalog.md) (241 PDF arrangements, 225 available MXL, 93% overall coverage, Trombone Quartet at 100%) and [`esquartet/musx_catalog.md`](file:///H:/Documents/GitHub/esquartet/musx_catalog.md).
+- Updated [`duetplay/public/quartet-songs.json`](file:///H:/Documents/GitHub/duetplay/public/quartet-songs.json) with all 6 ingested trombone quartet MXLs (manifest reached 212 songs).
+- Passed full validation suite (`npm run validate` and `npm run build:quartet`) with 0 failures and 0 warnings.
+
+# 2026-11-25 21:32
+> "I replaced \`H:\\Documents\\Dropbox\\Music\\Sax Quartet\\PDFs\\xmas - trio\\Part 1 - Alto Sax\\Silent Night (AEL) - trio - Alto Sax (part 1 of 3).pdf\` . Update the combined PDF"
+
+- Replaced miniaturized Alto Sax Part 1 (substitute part, page 6) in [`esquartet/sheetmusic/silent_night_trio.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/silent_night_trio.pdf) using the updated source part [`H:/Documents/Dropbox/Music/Sax Quartet/PDFs/xmas - trio/Part 1 - Alto Sax/Silent Night (AEL) - trio - Alto Sax (part 1 of 3).pdf`](file:///H:/Documents/Dropbox/Music/Sax%20Quartet/PDFs/xmas%20-%20trio/Part%201%20-%20Alto%20Sax/Silent%20Night%20(AEL)%20-%20trio%20-%20Alto%20Sax%20(part%201%20of%203).pdf).
+- Verified with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs); all 9 pages of [`silent_night_trio.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/silent_night_trio.pdf) now pass with normal page bounds (0 defects).
+- Regenerated [`esquartet/repertoire_mxl_catalog.md`](file:///H:/Documents/GitHub/esquartet/repertoire_mxl_catalog.md) and [`esquartet/musx_catalog.md`](file:///H:/Documents/GitHub/esquartet/musx_catalog.md).
+- Passed full validation suite (`npm run validate` and `npm run build:quartet`) with 0 failures and 0 warnings.
+
 # 2026-11-25 06:25
 > "I'm looking through musx_catalog.md
 1. `Divertimento K137 (Mozart) - Allegro di molto` is the same as Divertimento K137-II (already on website)

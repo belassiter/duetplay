@@ -419,6 +419,21 @@
     "style": "Holiday"
   },
   {
+    "id": "carol_of_the_bells_trombone_quartet",
+    "filename": "carol_of_the_bells_trombone_quartet.mxl",
+    "title": "Carol of the Bells",
+    "composer": "Traditional",
+    "arranger": "Albert Einstein Lassiter",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
     "id": "carol_of_the_bells_trumpet_trio",
     "filename": "carol_of_the_bells_trumpet_trio.mxl",
     "title": "Carol of the Bells",
@@ -770,6 +785,21 @@
       "Alto Sax",
       "Tenor Sax",
       "Bari Sax"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
+    "id": "dreidel_song_trombone_quartet",
+    "filename": "dreidel_song_trombone_quartet.mxl",
+    "title": "Dreidel Song",
+    "composer": "Traditional",
+    "arranger": "T. Tanaka",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
     ],
     "difficulty": "Medium",
     "style": "Holiday"
@@ -1415,6 +1445,21 @@
     "style": "Classical"
   },
   {
+    "id": "jingle_bell_rock_trombone_quartet",
+    "filename": "jingle_bell_rock_trombone_quartet.mxl",
+    "title": "Jingle Bell Rock",
+    "composer": "Bobby Helms/Hank Garland",
+    "arranger": "Albert Einstein Lassiter",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
+    ],
+    "difficulty": "Medium-Easy",
+    "style": "Holiday"
+  },
+  {
     "id": "jingle_bell_rock_trumpet_trio",
     "filename": "jingle_bell_rock_trumpet_trio.mxl",
     "title": "Jingle Bell Rock",
@@ -1514,6 +1559,21 @@
       "Alto Sax",
       "Tenor Sax",
       "Bari Sax"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
+    "id": "joy_to_the_world_trombone_quartet",
+    "filename": "joy_to_the_world_trombone_quartet.mxl",
+    "title": "Joy to the World",
+    "composer": "Isaac Watts/Hoyt Axton",
+    "arranger": "Albert Einstein Lassiter",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
     ],
     "difficulty": "Medium",
     "style": "Holiday"
@@ -1647,6 +1707,21 @@
       "Alto Sax",
       "Tenor Sax",
       "Bari Sax"
+    ],
+    "difficulty": "Easy",
+    "style": "Holiday"
+  },
+  {
+    "id": "let_it_snow_trombone_quartet",
+    "filename": "let_it_snow_trombone_quartet.mxl",
+    "title": "Let It Snow!",
+    "composer": "Sammy Cahn/Jule Styne",
+    "arranger": "Terril Tanaka/Albert Einstein Lassiter",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4 (bass)"
     ],
     "difficulty": "Easy",
     "style": "Holiday"
@@ -2124,6 +2199,21 @@
       "Alto Sax",
       "Tenor Sax",
       "Bari Sax"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
+    "id": "rudolph_trombone_quartet",
+    "filename": "rudolph_trombone_quartet.mxl",
+    "title": "Rudolph, the Red-Nosed Reindeer",
+    "composer": "Johnny Marks",
+    "arranger": "Albert Einstein Lassiter",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
     ],
     "difficulty": "Medium",
     "style": "Holiday"
@@ -2649,6 +2739,21 @@
     "style": "Holiday"
   },
   {
+    "id": "sugar_rum_cherry_trombone_quartet",
+    "filename": "sugar_rum_cherry_trombone_quartet.mxl",
+    "title": "Sugar Rum Cherry",
+    "composer": "Peter Ilyich Tchaikovsky",
+    "arranger": "Strayhorn/Lassiter",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
+    ],
+    "difficulty": "Medium-Hard",
+    "style": "Holiday"
+  },
+  {
     "id": "super_mario_world_ending_sax_quartet_satb",
     "filename": "super_mario_world_ending_sax_quartet_SATB.mxl",
     "title": "Super Mario World Ending Medley",
@@ -2957,6 +3062,21 @@
       "Alto Sax",
       "Tenor Sax",
       "Bari Sax"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
+    "id": "winter_wonderland_trombone_quartet",
+    "filename": "winter_wonderland_trombone_quartet.mxl",
+    "title": "Winter Wonderland",
+    "composer": "Richard B. Smith/Felix Bernard",
+    "arranger": "Terrill Tanaka",
+    "instruments": [
+      "Trombone 1",
+      "Trombone 2",
+      "Trombone 3",
+      "Trombone 4"
     ],
     "difficulty": "Medium",
     "style": "Holiday"
