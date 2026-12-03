@@ -507,6 +507,21 @@
     "style": "Holiday"
   },
   {
+    "id": "christmas_waltz_4bari",
+    "filename": "christmas_waltz_4bari.mxl",
+    "title": "Christmas Waltz",
+    "composer": "Cahn/Styne",
+    "arranger": "Brent Edstrom\r\nAdapted by Brian Einstein Lassiter",
+    "instruments": [
+      "Bari Sax 1",
+      "Bari Sax 2",
+      "Bari Sax 3",
+      "Bari Sax 4"
+    ],
+    "difficulty": "Medium-Hard",
+    "style": "Holiday"
+  },
+  {
     "id": "christmas_waltz_sax_quartet_satb",
     "filename": "christmas_waltz_sax_quartet_SATB.mxl",
     "title": "Christmas Waltz, The",
@@ -1623,6 +1638,21 @@
     "style": "Holiday"
   },
   {
+    "id": "j_bells_4bari",
+    "filename": "j_bells_4bari.mxl",
+    "title": "Jingle Bells",
+    "composer": "Traditional",
+    "arranger": "Albert Einstein Lassiter",
+    "instruments": [
+      "Bari Sax 1",
+      "Bari Sax 2",
+      "Bari Sax 3",
+      "Bari Sax 4"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
     "id": "kens_theme",
     "filename": "kens_theme.mxl",
     "title": "Ken's Theme",
@@ -2415,8 +2445,8 @@
     "id": "silent_night_sax_quartet_satb",
     "filename": "silent_night_sax_quartet_SATB.mxl",
     "title": "Silent Night",
-    "composer": "AEL",
-    "arranger": "",
+    "composer": "Traditional",
+    "arranger": "Albert Einstein Lassiter",
     "instruments": [
       "Soprano Sax",
       "Alto Sax",
@@ -2424,6 +2454,21 @@
       "Bari Sax"
     ],
     "difficulty": "Easy",
+    "style": "Holiday"
+  },
+  {
+    "id": "silent_night_tanaka_4bari",
+    "filename": "silent_night_tanaka_4bari.mxl",
+    "title": "Silent Night",
+    "composer": "Traditional",
+    "arranger": "Terrill Tanaka",
+    "instruments": [
+      "Bari Sax 1",
+      "Bari Sax 2",
+      "Bari Sax 3",
+      "Bari Sax 4"
+    ],
+    "difficulty": "Medium",
     "style": "Holiday"
   },
   {
@@ -3008,6 +3053,21 @@
     "style": "Holiday"
   },
   {
+    "id": "what_child_is_this_tanaka_4bari",
+    "filename": "what_child_is_this_tanaka_4bari.mxl",
+    "title": "What Child Is This",
+    "composer": "Traditional / Desmond",
+    "arranger": "Terrill Tanaka",
+    "instruments": [
+      "Bari Sax 1",
+      "Bari Sax 2",
+      "Bari Sax 3",
+      "Bari Sax 4"
+    ],
+    "difficulty": "Medium-Hard",
+    "style": "Holiday"
+  },
+  {
     "id": "what_child_is_this_tanaka_sax_quartet_satb",
     "filename": "what_child_is_this_tanaka_sax_quartet_SATB.mxl",
     "title": "What Child Is This (Tanaka)",
@@ -3095,6 +3155,21 @@
     ],
     "difficulty": "Medium-Hard",
     "style": "Video Game"
+  },
+  {
+    "id": "youre_a_mean_one_4bari",
+    "filename": "youre_a_mean_one_4bari.mxl",
+    "title": "You're a Mean One, Mr. Grinch",
+    "composer": "Albert Hague",
+    "arranger": "Brian Einstein Lassiter",
+    "instruments": [
+      "Bari Sax 1",
+      "Bari Sax 2",
+      "Bari Sax 3",
+      "Bari Sax 4"
+    ],
+    "difficulty": "Medium-Hard",
+    "style": "Holiday"
   },
   {
     "id": "youre_a_mean_one_bass_clarinet_quartet",

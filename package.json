@@ -15,7 +15,8 @@
     "check": "tsc -b && eslint .",
     "test": "vitest run",
     "test:watch": "vitest",
-    "validate": "npm run check && npm test && npm run build",
+    "validate:html": "node -e \"import('fs').then(async fs => { if (fs.existsSync('../esquartet/validate_html.js')) { const { execFileSync } = await import('child_process'); execFileSync('node', ['../esquartet/validate_html.js'], { stdio: 'inherit' }); } })\"",
+    "validate": "npm run check && npm run validate:html && npm test && npm run build",
     "preview": "vite preview",
     "preview:quartet": "vite preview --outDir dist-quartet"
   },

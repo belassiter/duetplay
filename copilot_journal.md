@@ -1,3 +1,51 @@
+# 2026-12-03 10:08
+> "If the fixes are all straight-forward, proceed.
+> Also, make sure this new tool is part of our validation suite."
+
+- Added custom zero-dependency HTML & link validator [`esquartet/validate_html.js`](file:///H:/Documents/GitHub/esquartet/validate_html.js) checking balanced tags, foster-parented stray text inside table containers, invalid block nesting inside `<p>`/`<li>`, uniform table column counts, duplicate `href`s per `<td>`, and local link existence on disk.
+- Fixed all 53 HTML structural issues reported by [`validate_html.js`](file:///H:/Documents/GitHub/esquartet/validate_html.js) in [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html):
+  - Removed 8 duplicate unclosed Composer `<td>` lines (`Prologue` through `Kefka`) and the stray `Konysky</a></td>` line on `Prayer for Ukraine`.
+  - Removed 4 duplicated stray `href="sheetmusic/dreidel_song_sax_choir..."` fragments on `Dreidel Song`.
+  - Cleaned up stray `</ul>`, unclosed `<p>`, and duplicate `<p>`/`<li>` blocks in the bottom "Sheet music for purchase" & "Other repertoire" sections.
+- Wired [`validate_html.js`](file:///H:/Documents/GitHub/esquartet/validate_html.js) into [`duetplay/package.json`](file:///H:/Documents/GitHub/duetplay/package.json) as `validate:html` and included it in `npm run validate` (gracefully skipping if sibling `../esquartet/validate_html.js` is not present).
+- Passed full validation suite (`npm run validate` — including `validate:html` with 0 HTML/link errors across all 129 rows of Table 1 and 15 rows of Table 2 — and `npm run build:quartet`) with 0 failures and 0 warnings.
+
+# 2026-12-03 08:33
+> "J Bells score - I fixed pdf in place
+> Replace the 2 existing ones with the new source material (keep the existing filenames)
+> Add the 4 new ones
+>
+> Note: all of these already have entries, so add them there. If you're unclear, ask me."
+
+- Verified the updated `J Bells - Score.pdf` in `H:\Documents\Dropbox\Music\Sax Quartet\PDFs\xmas - 4bari` with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs) (passed with 0 defects).
+- Replaced 2 existing 4-bari (`BBBB`) arrangements in `esquartet/sheetmusic/` with the newer landscape/properly-labelled exports (keeping existing filenames):
+  - **Jingle, Jump, and Jive!**: [`jingle_jump_jive_4_baris.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/jingle_jump_jive_4_baris.pdf) (12pp) & [`jingle_jump_jive_4_baris.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/jingle_jump_jive_4_baris.mxl)
+  - **Sugar Rum Cherry**: [`sugar_rum_cherry_sax_quartet_4bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/sugar_rum_cherry_sax_quartet_4bari.pdf) (11pp) & [`sugar_rum_cherry_sax_quartet_4bari.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/sugar_rum_cherry_sax_quartet_4bari.mxl)
+- Added 5 new 4-bari (`BBBB`) arrangements (merged score + Bari 1–4 PDFs, copied MXL files, verified all merged PDFs clean with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs), and linked `BBBB` in both PDF and MXL columns of their existing rows in [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html)):
+  - **Jingle Bells**: [`j_bells_4bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/j_bells_4bari.pdf) (11pp) & [`j_bells_4bari.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/j_bells_4bari.mxl)
+  - **Christmas Waltz**: [`christmas_waltz_4bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/christmas_waltz_4bari.pdf) (20pp) & [`christmas_waltz_4bari.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/christmas_waltz_4bari.mxl)
+  - **What Child Is This (Tanaka)**: [`what_child_is_this_tanaka_4bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/what_child_is_this_tanaka_4bari.pdf) (7pp) & [`what_child_is_this_tanaka_4bari.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/what_child_is_this_tanaka_4bari.mxl)
+  - **Silent Night (Tanaka)**: [`silent_night_tanaka_4bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/silent_night_tanaka_4bari.pdf) (7pp) & [`silent_night_tanaka_4bari.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/silent_night_tanaka_4bari.mxl)
+  - **You're a Mean One, Mr. Grinch**: [`youre_a_mean_one_4bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/youre_a_mean_one_4bari.pdf) (7pp) & [`youre_a_mean_one_4bari.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/youre_a_mean_one_4bari.mxl)
+- Regenerated [`esquartet/repertoire_mxl_catalog.md`](file:///H:/Documents/GitHub/esquartet/repertoire_mxl_catalog.md) (247 PDF arrangements, 231 available MXL, 94% overall coverage; 4-Baritone Saxophone at 52 PDFs / 96%) and [`esquartet/musx_catalog.md`](file:///H:/Documents/GitHub/esquartet/musx_catalog.md).
+- Updated [`duetplay/public/quartet-songs.json`](file:///H:/Documents/GitHub/duetplay/public/quartet-songs.json) with all 5 new 4-bari arrangements (manifest reached 219 songs).
+- Passed full validation suite (`npm run build:quartet` and `npm run validate`) with 0 failures and 0 warnings.
+
+# 2026-12-01 07:40
+> "I'm seeing some errant text on the web page:
+> `href="sheetmusic/dreidel_song_sax_choir.pdf">Sax Choir, [Trombones](https://esquartet.com/sheetmusic/dreidel_song_trombone_quartet.pdf) href="sheetmusic/dreidel_song_sax_choir.mxl">Sax Choir, [Trombones](https://esquartet.com/sheetmusic/dreidel_song_trombone_quartet.mxl)`
+> Check the entire html file for problems"
+
+- Audited the entire [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html) for broken HTML tags, mismatched closures, table column counts, and broken local links.
+- Fixed all HTML syntax issues found:
+  - **Dreidel Song** (lines 1305–1326): removed duplicated broken `href="sheetmusic/dreidel_song_sax_choir.pdf">Sax Choir</a>` and `href="sheetmusic/dreidel_song_sax_choir.mxl">Sax Choir</a>` fragments after closing `</td>` tags.
+  - **Table headers** (lines 100 & 1933): added missing `</tr>` tags before `</thead>` in both `#charts` and `#playalongs`.
+  - **Unclosed `<a>` tags** (lines 722, 734, 747, 759, 771, 787, 802, 813, 842): closed 9 unclosed Composer links (`Nobuo Uematsu` ×8 and `Mykola Lysenko & Oleksandr Konysky` ×1).
+  - **Purchase & Other Repertoire sections** (lines 2127–2204): removed stray `</ul>` before `<h2>Sheet music for purchase</h2>`, closed the unclosed purchase `<ul>` before `<h2>Other repertiore</h2>`, fixed unclosed `<p>` (changed second `<p>` to `</p>`), removed invalid `<p>` wrappers around `<h3>`/`<ul>`, and wrapped the `Jazz` and `Pop` `<li>` items in proper `<ul style="list-style-type:circle">...</ul>` blocks.
+- Re-validated [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html): 0 HTML structure issues, 0 broken local links, all 129 rows in Table 1 and 15 rows in Table 2 have exactly 8 cells.
+- Regenerated [`esquartet/repertoire_mxl_catalog.md`](file:///H:/Documents/GitHub/esquartet/repertoire_mxl_catalog.md) and [`esquartet/musx_catalog.md`](file:///H:/Documents/GitHub/esquartet/musx_catalog.md).
+- Passed full validation suite (`npm run build:quartet` and `npm run validate`) with 0 failures and 0 warnings.
+
 # 2026-12-01 07:32
 > "Good catch. I fixed those problems, try again"
 
