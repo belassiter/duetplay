@@ -597,6 +597,21 @@
     "style": "Video Game"
   },
   {
+    "id": "crescent_city_carol_of_the_bells_sax_quartet_satb",
+    "filename": "crescent_city_carol_of_the_bells_sax_quartet_SATB.mxl",
+    "title": "Crescent City Carol of the Bells",
+    "composer": "Mykola Leontovych",
+    "arranger": "Adapted by Brian Einstein Lassiter",
+    "instruments": [
+      "Soprano Sax",
+      "Alto Sax",
+      "Tenor Sax",
+      "Bari Sax"
+    ],
+    "difficulty": "Medium",
+    "style": "Holiday"
+  },
+  {
     "id": "deck_the_halls_3bari",
     "filename": "deck_the_halls_3bari.mxl",
     "title": "Deck the  Halls",

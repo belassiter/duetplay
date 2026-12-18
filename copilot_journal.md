@@ -1,3 +1,23 @@
+# 2026-12-18 07:20
+> "import new quartet arranagement, Crescent City Carol of the Bells"
+
+- Ingested **Crescent City Carol of the Bells** (Sax Quartet SATB) from `H:\Documents\Dropbox\Music\Sax Quartet\PDFs\xmas - quartet`:
+  - Merged Score (7pp) + Soprano, Alto, Tenor, Bari (3pp each) into [`crescent_city_carol_of_the_bells_sax_quartet_SATB.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/crescent_city_carol_of_the_bells_sax_quartet_SATB.pdf) (19 pages total).
+  - Copied MXL to [`crescent_city_carol_of_the_bells_sax_quartet_SATB.mxl`](file:///H:/Documents/GitHub/esquartet/sheetmusic/crescent_city_carol_of_the_bells_sax_quartet_SATB.mxl).
+  - Verified all source PDFs and the merged PDF with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs) (0 defects).
+- Added row to [`esquartet/repertoire.html`](file:///H:/Documents/GitHub/esquartet/repertoire.html) (Artist: EsQ, Composer: Mykola Leontovych, Style: Holiday, Difficulty: Medium).
+- Regenerated [`esquartet/repertoire_mxl_catalog.md`](file:///H:/Documents/GitHub/esquartet/repertoire_mxl_catalog.md) (249 PDF arrangements, 233 available MXL, 94% coverage) and [`esquartet/musx_catalog.md`](file:///H:/Documents/GitHub/esquartet/musx_catalog.md).
+- Updated [`duetplay/public/quartet-songs.json`](file:///H:/Documents/GitHub/duetplay/public/quartet-songs.json) (manifest reached 220 songs).
+- Passed full validation suite (`npm run build:quartet` and `npm run validate`, including `validate:html` with 0 HTML/link errors) with 0 failures and 0 warnings.
+
+# 2026-12-05 21:46
+> "I updated the 3-bari parts for "Skating" here: `H:\Documents\Dropbox\Music\Sax Quartet\PDFs\xmas - 3bari`
+> Can you replace the PDF on the website with these new ones?"
+
+- Replaced [`esquartet/sheetmusic/skating_3bari.pdf`](file:///H:/Documents/GitHub/esquartet/sheetmusic/skating_3bari.pdf) (7 pages: Score 4pp, Bari Sax 1–3 1pp each) from the updated Dropbox files in `H:\Documents\Dropbox\Music\Sax Quartet\PDFs\xmas - 3bari` (`score/`, `Brian/`, `Kevin/`, `Patrick/`).
+- Verified all 4 source PDFs and the merged PDF with [`scripts/check-pdf-miniaturization.cjs`](file:///H:/Documents/GitHub/duetplay/scripts/check-pdf-miniaturization.cjs) (0 defects).
+- Passed full validation suite (`npm run validate`, including `validate:html` with 0 HTML/link errors) with 0 failures and 0 warnings.
+
 # 2026-12-03 10:08
 > "If the fixes are all straight-forward, proceed.
 > Also, make sure this new tool is part of our validation suite."
